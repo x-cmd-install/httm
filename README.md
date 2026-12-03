@@ -48,12 +48,12 @@ Total: **16,112** lines of code across **48** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-02 | 1 | 0 | 0 | 0 | 0 | 87 |
-| 90d | 2026-09-02 | 2 | 0 | 0 | 0 | 1 | 90 |
-| last180d | 2026-06-04 | 5 | 1 | 0 | 2 | 1 | 128 |
-| 360d | 2025-12-06 | 5 | 2 | 0 | 5 | 1 | 180 |
-| last720d | 2024-12-11 | 46 | 12 | 0 | 9 | 1 | 792 |
+| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-04 | 1 | 0 | 0 | 0 | 0 | 87 |
+| 90d | 2026-09-04 | 2 | 0 | 0 | 0 | 1 | 90 |
+| last180d | 2026-06-06 | 4 | 0 | 0 | 2 | 1 | 128 |
+| 360d | 2025-12-08 | 5 | 2 | 0 | 5 | 1 | 180 |
+| last720d | 2024-12-13 | 46 | 12 | 0 | 9 | 1 | 792 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for httm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:29:42Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:25:35Z._
