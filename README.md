@@ -38,22 +38,22 @@ Total: **16,112** lines of code across **48** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,673 · **Forks**: 36 · **Open issues**: 63 · **Contributors**: 5
+- **Stars**: 1,672 · **Forks**: 37 · **Open issues**: 64 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 175 · **Merged PRs**: 91 · **Open PRs**: 1 · **Closed issues**: 57 · **Open issues**: 6 · **Commits**: 4797
+- **Releases**: 175 · **Merged PRs**: 91 · **Open PRs**: 1 · **Closed issues**: 57 · **Open issues**: 7 · **Commits**: 4797
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 1 | 0 | 1 | 0 | 0 | 87 |
-| 90d | 2026-09-20 | 1 | 0 | 1 | 0 | 0 | 87 |
-| last180d | 2026-06-22 | 3 | 0 | 1 | 1 | 1 | 114 |
-| 360d | 2025-12-24 | 5 | 2 | 1 | 5 | 1 | 180 |
-| last720d | 2024-12-29 | 46 | 12 | 1 | 9 | 1 | 791 |
+| 30d | 2026-11-20 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-21 | 1 | 0 | 1 | 0 | 1 | 64 |
+| 90d | 2026-09-21 | 1 | 0 | 1 | 0 | 1 | 87 |
+| last180d | 2026-06-23 | 3 | 0 | 1 | 1 | 2 | 107 |
+| 360d | 2025-12-25 | 5 | 2 | 1 | 5 | 2 | 178 |
+| last720d | 2024-12-30 | 46 | 12 | 1 | 9 | 2 | 791 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for httm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:57:08Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:49:52Z._
