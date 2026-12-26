@@ -1,25 +1,3 @@
-- repo: nix_stable_24_05
-  srcname: httm
-  visiblename: httm
-  version: 0.23.3
-  origversion: null
-  status: outdated
-  summary: Interactive, file-level Time Machine-like tool for ZFS/btrfs
-  maintainers:
-    - wyndon@github
-  licenses:
-    - MPL-2.0
-- repo: nix_stable_24_11
-  srcname: httm
-  visiblename: httm
-  version: 0.43.2
-  origversion: null
-  status: outdated
-  summary: Interactive, file-level Time Machine-like tool for ZFS/btrfs
-  maintainers:
-    - wyndon@github
-  licenses:
-    - MPL-2.0
 - repo: alpine_3_18
   subrepo: community
   srcname: httm
@@ -44,17 +22,6 @@
   summary: Interactive, file-level Time Machine-like tool for ZFS/btrfs (documentation)
   maintainers:
     - jakub@jirutka.cz
-  licenses:
-    - MPL-2.0
-- repo: nix_stable_25_05
-  srcname: httm
-  visiblename: httm
-  version: 0.47.0
-  origversion: null
-  status: outdated
-  summary: Interactive, file-level Time Machine-like tool for ZFS/btrfs
-  maintainers:
-    - wyndon@github
   licenses:
     - MPL-2.0
 - repo: alpine_3_19
@@ -185,17 +152,6 @@
   summary: Interactive, file-level Time Machine-like tool for ZFS/btrfs (documentation)
   maintainers:
     - jakub@jirutka.cz
-  licenses:
-    - MPL-2.0
-- repo: nix_stable_25_11
-  srcname: httm
-  visiblename: httm
-  version: 0.49.9
-  origversion: null
-  status: outdated
-  summary: Interactive, file-level Time Machine-like tool for ZFS/btrfs
-  maintainers:
-    - wyndon@github
   licenses:
     - MPL-2.0
 - repo: alpine_3_24
@@ -338,6 +294,50 @@
   origversion: null
   status: rolling
   summary: Interactive, file-level Time Machine-like tool for ZFS/btrfs
+- repo: nix_stable_24_05
+  srcname: httm
+  visiblename: httm
+  version: 0.23.3
+  origversion: null
+  status: outdated
+  summary: Interactive, file-level Time Machine-like tool for ZFS/btrfs
+  maintainers:
+    - wyndon@github
+  licenses:
+    - MPL-2.0
+- repo: nix_stable_24_11
+  srcname: httm
+  visiblename: httm
+  version: 0.43.2
+  origversion: null
+  status: outdated
+  summary: Interactive, file-level Time Machine-like tool for ZFS/btrfs
+  maintainers:
+    - wyndon@github
+  licenses:
+    - MPL-2.0
+- repo: nix_stable_25_05
+  srcname: httm
+  visiblename: httm
+  version: 0.47.0
+  origversion: null
+  status: outdated
+  summary: Interactive, file-level Time Machine-like tool for ZFS/btrfs
+  maintainers:
+    - wyndon@github
+  licenses:
+    - MPL-2.0
+- repo: nix_stable_25_11
+  srcname: httm
+  visiblename: httm
+  version: 0.49.9
+  origversion: null
+  status: outdated
+  summary: Interactive, file-level Time Machine-like tool for ZFS/btrfs
+  maintainers:
+    - wyndon@github
+  licenses:
+    - MPL-2.0
 - repo: nix_stable_26_05
   srcname: httm
   visiblename: httm
@@ -369,5 +369,41 @@
   summary: Interactive, file-level Time Machine-like tool for ZFS/btrfs
   maintainers:
     - wyndon@github
+  licenses:
+    - MPL-2.0
+- repo: vaur
+  srcname: httm
+  binname: httm
+  visiblename: httm
+  version: 0.51.1
+  origversion: 0.51.1-1
+  status: newest
+  summary: Prints the size, date and locations of available unique versions (deduplicated by modify time and size) of files residing on ZFS, BTRFS, or NILFS snapshots.
+  maintainers:
+    - xgjmibzr@aur
+  licenses:
+    - MPL-2.0
+- repo: vaur
+  srcname: httm-bin
+  binname: httm-bin
+  visiblename: httm-bin
+  version: 0.51.1
+  origversion: 0.51.1-1
+  status: newest
+  summary: Prints the size, date and locations of available unique versions (deduplicated by modify time and size) of files residing on ZFS, BTRFS, or NILFS snapshots. (binary .deb)
+  maintainers:
+    - xgjmibzr@aur
+  licenses:
+    - MPL-2.0
+- repo: vaur
+  srcname: httm-git
+  binname: httm-git
+  visiblename: httm-git
+  version: r4710.52e9d9c8
+  origversion: r4710.52e9d9c8-1
+  status: rolling
+  summary: Prints the size, date and locations of available unique versions (deduplicated by modify time and size) of files residing on ZFS, BTRFS, or NILFS snapshots.
+  maintainers:
+    - xgjmibzr@aur
   licenses:
     - MPL-2.0
