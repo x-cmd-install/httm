@@ -38,7 +38,7 @@ Total: **16,112** lines of code across **48** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,675 · **Forks**: 37 · **Open issues**: 64 · **Contributors**: 5
+- **Stars**: 1,676 · **Forks**: 37 · **Open issues**: 64 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **16,112** lines of code across **48** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 1 | 1 |
-| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 1 | 65 |
-| 90d | 2026-09-26 | 1 | 0 | 0 | 0 | 1 | 88 |
-| last180d | 2026-06-28 | 3 | 0 | 0 | 1 | 2 | 108 |
-| 360d | 2025-12-30 | 5 | 2 | 0 | 4 | 2 | 179 |
-| last720d | 2025-01-04 | 46 | 12 | 0 | 9 | 2 | 792 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 1 | 1 |
+| last60d | 2026-10-27 | 0 | 0 | 0 | 0 | 1 | 65 |
+| 90d | 2026-09-27 | 1 | 0 | 0 | 0 | 1 | 88 |
+| last180d | 2026-06-29 | 3 | 0 | 0 | 1 | 2 | 108 |
+| 360d | 2025-12-31 | 5 | 2 | 0 | 4 | 2 | 179 |
+| last720d | 2025-01-05 | 46 | 12 | 0 | 9 | 2 | 792 |
 
 ## Release assets
 
@@ -61,6 +61,16 @@ Total: **16,112** lines of code across **48** files in the top 5 languages.
 |-------|-----:|--------|
 | [httm-0.51.1-2.x86_64.rpm](https://github.com/kimono-koans/httm/releases/download/0.51.1/httm-0.51.1-2.x86_64.rpm) | 5.6 MiB | `runtime/rpm/x86_64` |
 | [httm_0.51.1-1_amd64.deb](https://github.com/kimono-koans/httm/releases/download/0.51.1/httm_0.51.1-1_amd64.deb) | 5.3 MiB | `runtime/deb/amd64` |
+
+## Distribution status
+
+Reported by **34** distros on [repology.org](https://repology.org/project/httm). **8** are ✅ on the latest upstream release, **23** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.51.1` | ✅ latest |
+| Nix unstable | `0.51.1` | ✅ latest |
+| Alpine edge | `0.49.9` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -71,4 +81,4 @@ Install metadata for httm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:12:32Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:46:12Z._
